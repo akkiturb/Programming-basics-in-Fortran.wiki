@@ -1,0 +1,10 @@
+Welcome to the Programming-basics-in-Fortran wiki!
+
+Fortran: Fortran abbreviated as Formula Translator is a general purpose compiled imperative programming that is especially suited for numeric computation and scientific computing.
+
+Why Fortran?
+
+Easy to learn compared to other programming languages.
+Widely used by physicist all over the world.
+Much better for algorithms that can be solved using arrays and not need sophisticated structures so infield###  like Finite difference, finite element methods.
+ 
